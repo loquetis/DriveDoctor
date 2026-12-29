@@ -19,3 +19,8 @@ Shows the health of every physical drive in plain English (Good / Watch / Replac
 
 ## Limitations
 Not fully verified: the elevated (UAC) path, smartctl on the RAID-bus drives and the self-test could not be exercised without approving a UAC prompt, so they are covered only by fixtures. Drives behind some USB bridges or RAID controllers may not expose SMART. A card reader with no media shows as "Unknown, 0 GB". Not code-signed.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report bugs, suggest features, and open pull requests. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+
