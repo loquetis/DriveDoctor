@@ -1,0 +1,84 @@
+name: Bug report
+description: Report a problem with DriveDoctor
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. Please fill in as much detail as you can.
+        Do **not** use this form for security vulnerabilities; see the [security policy](https://github.com/loquetis/DriveDoctor/security/policy).
+  - type: input
+    id: version
+    attributes:
+      label: DriveDoctor version
+      description: Shown in the window title, About page, or the release you downloaded (for example 1.0.0).
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Windows version
+      options:
+        - Windows 11
+        - Windows 10
+        - Other / not sure
+    validations:
+      required: true
+  - type: input
+    id: os_detail
+    attributes:
+      label: OS / platform details
+      description: Edition, build number, 64-bit, and whether you ran DriveDoctor as administrator.
+      placeholder: "Windows 11 23H2, 64-bit, not elevated"
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: How are you running DriveDoctor?
+      options:
+        - DriveDoctor.exe (packaged release)
+        - From source (python launcher.py)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: drives
+    attributes:
+      label: Drive type (if relevant)
+      description: HDD, SATA SSD, NVMe, USB, RAID, or mixed. Include model names if you can.
+      placeholder: "NVMe Samsung 980 PRO, USB HDD enclosure"
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Start DriveDoctor
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs and screenshots
+      description: Paste relevant lines from `%APPDATA%\DriveDoctor\drivedoctor.log`, or drag in screenshots. Remove serial numbers if you prefer not to share them.
+      render: shell
+    validations:
+      required: false

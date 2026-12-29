@@ -1,0 +1,54 @@
+name: Feature request
+description: Suggest an idea or improvement for DriveDoctor
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an improvement. DriveDoctor is a local, read-only Windows drive-health checker.
+  - type: input
+    id: version
+    attributes:
+      label: DriveDoctor version
+      description: Version you are using, if any (for example 1.0.0).
+      placeholder: "1.0.0"
+    validations:
+      required: false
+  - type: dropdown
+    id: os
+    attributes:
+      label: OS / platform
+      options:
+        - Windows 11
+        - Windows 10
+        - Other / not sure
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or opportunity
+      description: What is missing or awkward today?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: What should DriveDoctor do?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context
+      description: Screenshots, drive types, or other details.
+    validations:
+      required: false
