@@ -24,3 +24,9 @@ Not fully verified: the elevated (UAC) path, smartctl on the RAID-bus drives and
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for how to report bugs, suggest features, and open pull requests. Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
+## License
+
+MIT, see [LICENSE](LICENSE).
+
+Bundled third-party components keep their own licenses: smartmontools (GNU GPL v2 or later) in [bundled/smartmontools/COPYING.txt](bundled/smartmontools/COPYING.txt).
+
